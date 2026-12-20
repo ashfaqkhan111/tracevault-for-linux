@@ -4,6 +4,9 @@
 
 package com.library.travevault;
 
+import dashboard.FileUpload;
+import java.awt.EventQueue;
+
 /**
  *
  * @author khan
@@ -11,6 +14,8 @@ package com.library.travevault;
 public class Travevault {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+       EventQueue.invokeLater(() -> 
+       {new FileUpload().setVisible(true);
+       });
     }
 }
