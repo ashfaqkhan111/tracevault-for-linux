@@ -6,6 +6,7 @@ package com.library.travevault;
 
 import dashboard.Main;
 import java.awt.EventQueue;
+import dashboard.MalwareFileUpload;
 
 /**
  *
@@ -18,6 +19,8 @@ public class Travevault {
 //       {new FileUpload().setVisible(true);
 //       });
 
-         EventQueue.invokeLater(() -> {new Main().setVisible(true);});
+//         EventQueue.invokeLater(() -> {new Main().setVisible(true);});
+            
+            EventQueue.invokeLater(() -> {new MalwareFileUpload().setVisible(true);});
     }
 }
