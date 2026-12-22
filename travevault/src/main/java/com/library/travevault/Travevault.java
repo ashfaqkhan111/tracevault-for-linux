@@ -4,7 +4,7 @@
 
 package com.library.travevault;
 
-import dashboard.FileUpload;
+import dashboard.Main;
 import java.awt.EventQueue;
 
 /**
@@ -14,8 +14,10 @@ import java.awt.EventQueue;
 public class Travevault {
 
     public static void main(String[] args) {
-       EventQueue.invokeLater(() -> 
-       {new FileUpload().setVisible(true);
-       });
+//       EventQueue.invokeLater(() -> 
+//       {new FileUpload().setVisible(true);
+//       });
+
+         EventQueue.invokeLater(() -> {new Main().setVisible(true);});
     }
 }
